@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submission Form</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    
+<form action="./page 2/index.html">
+
+    
+    <div class="main-container">
+    <h1>Travel Reservation Form</h1>
+    
+    <div>
+        <label for="full-name" class="name n-e-label">Full Name</label>
+        <input type="text" placeholder="Enter Full Name" id="full-name" class="name-and-email" required>
+        <label for="email" class="email n-e-label">Email</label>
+        <input type="email" placeholder="Enter Your Email" id="email" class="name-and-email" >
+        
+    </div>
+    
+    <div>
+        <label for="persons" class="labels">No. of persons</label>
+            <input type="number" id="persons" placeholder="Enter No.Of Persons" class="persons-and-date" required>
+
+            <label for="date" class="date labels ">Arrival date</label>
+            <input type="date" id="date" class="persons-and-date " required>
+        </div>
+
+
+    <div>
+    <label for="">Choose your package</label>
+<select name="city" id="choose-package" required>
+    <option value="Choose-tour" disabled selected>Choose Option</option>
+    <option value="USA">Austrailia</option>
+    <option value="USA">Switzerland</option>
+    <option value="Saudi-Arabia">Saudi Arabia</option>
+    <option value="Malaysia">Malaysia</option>
+    <option value="UK">Miyanmar</option>
+    <option value="UAE">UAE</option>
+</select>
+</div>
+
+
+<div>
+    <p>What would you want to avail ?</p>
+    <label for="boarding">Boarding</label>
+    <input type="checkbox" name="Boarding" id="boarding">
+    
+    <label for="fooding" class="fooding">Fooding</label>
+    <input type="checkbox" name="Boarding" id="fooding">
+
+    <label for="sight-seeing" class="sight-seeing">Sight seeing</label>
+    <input type="checkbox" name="Boarding" id="sight-seeing">
+</div>
+
+
+
+<div>
+        <label for="persons">Discount Coupon Code (optional)</label>
+        <input type="text" id="persons" placeholder="Enter Coupon Code">
+    </div>
+    
+    <div>
+        <p>I agree terms and conditions</p>
+    <input type="radio" id="agree" name="radio" value="agree" required>
+    <label for="agree">agree</label>
+    <input type="radio" id="disagree" name="radio" value="disagree">
+    <label for="disagree">disagree</label>
+
+    </div>
+
+    <div>
+        <label for="file" class="image-label">upload image</label>
+        <input type="file" id="file" accept="image" required>
+    </div>
+
+    <button>SUBMIT</button>
+
+</div>
+
+</form>
+
+
+</body>
+</html>

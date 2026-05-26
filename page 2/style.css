@@ -1,0 +1,26 @@
+.container{
+    margin: 6% 20%; text-align: center;
+    background-color: rgb(243, 243, 243);
+    padding: 5%; padding-top: 7%;
+    width: 50%;
+}
+
+img{
+    width: 30%;
+}
+
+h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    translate: 0% -100%;
+}
+
+@media all and (max-width:430px) {
+    
+    .container{
+        width: 90%; margin: 2% 0%;
+    }
+}
